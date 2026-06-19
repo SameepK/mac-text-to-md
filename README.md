@@ -12,6 +12,7 @@ Save selected text from any app as a `.md` file using a system-wide macOS Servic
 ## Install
 
 ```bash
+git clone https://github.com/SameepK/mac-text-to-md.git
 cd mac-text-to-md
 chmod +x install.sh scripts/text-to-md.sh
 ./install.sh
